@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подключение к VPN</title>
+    <meta http-equiv="refresh" content="0; url=vless://1595d0ce-e691-42b6-9a1f-de586153b71d@job.skooph.ru:25118?security=reality&sni=google.com&fp=chrome&pbk=Z1L0A3fTi9FWuwCrvtZa-_wjJ9JZOd4-Pfl3_xofOAw&sid=bea9b73d&spx=/&type=tcp&flow=xtls-rprx-vision&encryption=none#ЧАЮ_2">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f2f5;
+            color: #333;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 18px;
+            color: #fff;
+            background-color: #007bff;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <h2>Открываем VPN клиент...</h2>
+    <p>Если ничего не произошло, нажмите на кнопку ниже:</p>
+    <a href="vless://1595d0ce-e691-42b6-9a1f-de586153b71d@job.skooph.ru:25118?security=reality&sni=google.com&fp=chrome&pbk=Z1L0A3fTi9FWuwCrvtZa-_wjJ9JZOd4-Pfl3_xofOAw&sid=bea9b73d&spx=/&type=tcp&flow=xtls-rprx-vision&encryption=none#ЧАЮ_2" class="btn">Подключить VPN</a>
+
+    <script>
+        setTimeout(function() {
+            window.location.href = "vless://1595d0ce-e691-42b6-9a1f-de586153b71d@job.skooph.ru:25118?security=reality&sni=google.com&fp=chrome&pbk=Z1L0A3fTi9FWuwCrvtZa-_wjJ9JZOd4-Pfl3_xofOAw&sid=bea9b73d&spx=/&type=tcp&flow=xtls-rprx-vision&encryption=none#ЧАЮ_2";
+        }, 500);
+    </script>
+</body>
+</html>
